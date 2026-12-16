@@ -1,0 +1,10 @@
+[user]
+	name = atsva
+	email = atlaschenx@gmail.com
+[init]
+	defaultBranch = main
+[core]
+	editor = nvim
+	pager = less -R -F -X
+	autocrlf = input
+	quotepath = false

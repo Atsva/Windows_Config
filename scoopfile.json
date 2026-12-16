@@ -1,0 +1,192 @@
+{
+    "buckets": [
+        {
+            "Name": "main",
+            "Source": "https://github.com/ScoopInstaller/Main",
+            "Updated": "2026-12-17T00:24:55+08:00",
+            "Manifests": 1757
+        },
+        {
+            "Name": "extras",
+            "Source": "https://github.com/ScoopInstaller/Extras",
+            "Updated": "2026-12-17T00:25:26+08:00",
+            "Manifests": 2484
+        },
+        {
+            "Name": "nerd-fonts",
+            "Source": "https://github.com/matthewjberger/scoop-nerd-fonts",
+            "Updated": "2026-11-27T07:37:52+08:00",
+            "Manifests": 367
+        }
+    ],
+    "apps": [
+        {
+            "Name": "7zip",
+            "Version": "26.06",
+            "Source": "main",
+            "Updated": "2026-12-17T02:27:02.4775176+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "aria2",
+            "Version": "1.37.0-1",
+            "Source": "main",
+            "Updated": "2026-12-17T02:44:51.2900074+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "bat",
+            "Version": "0.27.0",
+            "Source": "main",
+            "Updated": "2026-12-17T02:53:32.7805468+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "CascadiaMono-NF",
+            "Version": "3.5.1",
+            "Source": "nerd-fonts",
+            "Updated": "2026-12-17T03:38:56.7857993+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "coreutils",
+            "Version": "5.97.3",
+            "Source": "main",
+            "Updated": "2026-12-17T03:04:27.9332608+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "eza",
+            "Version": "0.23.5",
+            "Source": "main",
+            "Updated": "2026-12-17T02:53:30.0483029+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "fd",
+            "Version": "10.5.2",
+            "Source": "main",
+            "Updated": "2026-12-17T03:06:08.4712268+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "ffmpeg",
+            "Version": "9.1",
+            "Source": "main",
+            "Updated": "2026-12-17T03:06:31.6985945+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "fzf",
+            "Version": "0.76.0",
+            "Source": "main",
+            "Updated": "2026-12-17T03:06:10.8192225+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "git",
+            "Version": "2.56.1.2",
+            "Source": "main",
+            "Updated": "2026-12-17T02:27:35.3538694+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "glow",
+            "Version": "3.1.0",
+            "Source": "main",
+            "Updated": "2026-12-17T03:10:00.9857304+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "jid",
+            "Version": "1.1.3",
+            "Source": "main",
+            "Updated": "2026-12-17T03:07:26.5676562+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "jq",
+            "Version": "1.8.2",
+            "Source": "main",
+            "Updated": "2026-12-17T03:06:12.6504689+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "less",
+            "Version": "710",
+            "Source": "main",
+            "Updated": "2026-12-17T02:55:20.5179012+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "mingw",
+            "Version": "16.2.0-rt_v14-rev1",
+            "Source": "main",
+            "Updated": "2026-12-17T03:16:58.0780143+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "neovim",
+            "Version": "0.13.0",
+            "Source": "main",
+            "Updated": "2026-12-17T03:04:45.271895+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "nodejs",
+            "Version": "26.15.0",
+            "Source": "main",
+            "Updated": "2026-12-17T03:13:19.1543013+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "ripgrep",
+            "Version": "16.0.0",
+            "Source": "main",
+            "Updated": "2026-12-17T03:06:34.0834913+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "rustup",
+            "Version": "1.29.3",
+            "Source": "main",
+            "Updated": "2026-12-17T03:15:07.3296443+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "starship",
+            "Version": "1.28.0",
+            "Source": "main",
+            "Updated": "2026-12-17T02:53:27.7297788+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "tree-sitter",
+            "Version": "0.27.3",
+            "Source": "main",
+            "Updated": "2026-12-17T04:04:17.8317469+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "uv",
+            "Version": "0.13.16",
+            "Source": "main",
+            "Updated": "2026-12-17T03:12:56.5914938+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "vcredist2022",
+            "Version": "14.52.37025.0",
+            "Source": "extras",
+            "Updated": "2026-12-17T02:59:44.8214604+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "zoxide",
+            "Version": "0.11.0",
+            "Source": "main",
+            "Updated": "2026-12-17T02:53:34.6704316+08:00",
+            "Info": ""
+        }
+    ]
+}
