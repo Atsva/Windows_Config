@@ -3,13 +3,13 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main",
-            "Updated": "2026-12-17T00:24:55+08:00",
+            "Updated": "2026-12-17T04:43:34+08:00",
             "Manifests": 1757
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-17T00:25:26+08:00",
+            "Updated": "2026-12-17T05:31:13+08:00",
             "Manifests": 2484
         },
         {
@@ -179,6 +179,13 @@
             "Version": "14.52.37025.0",
             "Source": "extras",
             "Updated": "2026-12-17T02:59:44.8214604+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "yazi",
+            "Version": "26.9.1",
+            "Source": "main",
+            "Updated": "2026-12-17T06:00:01.6799272+08:00",
             "Info": ""
         },
         {

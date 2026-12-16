@@ -73,3 +73,14 @@ if (Get-Command zoxide -ErrorAction SilentlyContinue) {
     Remove-Item Function:cd -Force -ErrorAction SilentlyContinue
     Invoke-Expression (& { (zoxide init powershell --cmd cd | Out-String) })
 }
+
+# Yazi 联动函数：按 q 退出时同步切换外层终端路径（按 Q 退出则保持原路径）
+function y {
+    $tmp = [System.IO.Path]::GetTempFileName()
+    yazi $args --cwd-file="$tmp"
+    $cwd = Get-Content -Path $tmp -Encoding UTF8
+    if (-not [String]::IsNullOrEmpty($cwd) -and $cwd -ne $PWD.Path) {
+        Set-Location -LiteralPath (Resolve-Path -LiteralPath $cwd).Path
+    }
+    Remove-Item -Path $tmp
+}
