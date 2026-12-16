@@ -65,4 +65,11 @@ function proxy_off {
 
 # 7. 初始化 Starship 提示符与 Zoxide 目录跳转（保持在文件末尾）
 Invoke-Expression (&starship init powershell)
-Invoke-Expression (& { (zoxide init powershell | Out-String) })
+
+
+# zoxide 接管 cd 与 cdi（自动回退到原生 Set-Location）
+if (Get-Command zoxide -ErrorAction SilentlyContinue) {
+    Remove-Item Alias:cd -Force -ErrorAction SilentlyContinue
+    Remove-Item Function:cd -Force -ErrorAction SilentlyContinue
+    Invoke-Expression (& { (zoxide init powershell --cmd cd | Out-String) })
+}
