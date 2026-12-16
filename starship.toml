@@ -2,7 +2,7 @@
 
 # 12.5 寸小屏紧凑设置：去掉命令上方的默认空行，加快目录扫描
 add_newline = false
-scan_timeout = 30
+scan_timeout = 200
 
 [directory]
 truncation_length = 3
