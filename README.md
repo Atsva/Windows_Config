@@ -24,4 +24,19 @@ scoop import "$HOME\.config\scoopfile.json"
 New-Item -ItemType Directory -Path (Split-Path $PROFILE) -Force | Out-Null
 Copy-Item "$HOME\.config\windows\Microsoft.PowerShell_profile.ps1" $PROFILE -Force
 Copy-Item "$HOME\.config\windows\.gitconfig" "$HOME\.gitconfig" -Force
+
+
+# 3. 初始化 Rust GNU 工具链与 Python 解释器
+rustup default stable-x86_64-pc-windows-gnu
+rustup toolchain uninstall stable-x86_64-pc-windows-msvc
+uv python install 3.15
+
+# 4. 还原 Windows Terminal 字体与护眼配色（需先安装并打开过一次 Windows Terminal）
+$wtDir = "$env:LOCALAPPDATA\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState"
+if (Test-Path $wtDir) {
+    Copy-Item "$HOME\.config\windows\wt-settings.json" "$wtDir\settings.json" -Force
+}
+
+# 5. 首次启动 Neovim 自动安装插件与 Treesitter 语法高亮（如需加速可先执行 proxy_on）
+nvim
 ```
