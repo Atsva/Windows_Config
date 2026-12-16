@@ -17,7 +17,7 @@
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 irm get.scoop.sh | iex
 scoop install git
-git clone [https://github.com/Atsva/Windows_Config.git](https://github.com/Atsva/Windows_Config.git) "$HOME\.config"
+git clone https://github.com/Atsva/Windows_Config.git "$HOME\.config"
 scoop import "$HOME\.config\scoopfile.json"
 
 # 2. 还原外部引导文件与 Git 全局配置
