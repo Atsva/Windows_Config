@@ -182,13 +182,6 @@
             "Info": ""
         },
         {
-            "Name": "wezterm",
-            "Version": "20240203-110809-5046fc22",
-            "Source": "extras",
-            "Updated": "2026-12-17T04:40:55.9516974+08:00",
-            "Info": ""
-        },
-        {
             "Name": "zoxide",
             "Version": "0.11.0",
             "Source": "main",
