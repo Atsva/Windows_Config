@@ -1,0 +1,17 @@
+# Windows / macOS 系统杂项
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器临时与历史文件
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+nvim/.netrwhist
+
+# 防止后续 CLI 工具在此目录下生成认证凭据并泄露
+gh/hosts.yml
+*.pem
+*.key

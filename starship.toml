@@ -1,0 +1,37 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# 12.5 寸小屏紧凑设置：去掉命令上方的默认空行，加快目录扫描
+add_newline = false
+scan_timeout = 30
+
+[directory]
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " 󰌾"
+
+[git_branch]
+symbol = " "
+
+# 保留单色 Nerd Font 图标，精简掉冗长版本号
+[python]
+symbol = " "
+format = 'via [${symbol}(${virtualenv} )]($style)'
+
+[rust]
+symbol = " "
+format = 'via [${symbol}]($style)'
+
+[nodejs]
+symbol = " "
+format = 'via [${symbol}]($style)'
+
+[lua]
+symbol = " "
+format = 'via [${symbol}]($style)'
+
+[c]
+symbol = " "
+format = 'via [${symbol}]($style)'
+
+[package]
+disabled = true
