@@ -15,3 +15,5 @@ nvim/.netrwhist
 gh/hosts.yml
 *.pem
 *.key
+
+magpie/
