@@ -3,14 +3,14 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main",
-            "Updated": "2026-12-17T04:43:34+08:00",
-            "Manifests": 1757
+            "Updated": "2026-12-17T20:26:40+08:00",
+            "Manifests": 1760
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-17T05:31:13+08:00",
-            "Manifests": 2484
+            "Updated": "2026-12-17T20:26:33+08:00",
+            "Manifests": 2483
         },
         {
             "Name": "nerd-fonts",
@@ -126,6 +126,13 @@
             "Info": ""
         },
         {
+            "Name": "mpv",
+            "Version": "0.42.0",
+            "Source": "extras",
+            "Updated": "2026-12-17T20:38:35.3029587+08:00",
+            "Info": ""
+        },
+        {
             "Name": "neovim",
             "Version": "0.13.0",
             "Source": "main",
@@ -186,6 +193,13 @@
             "Version": "26.9.1",
             "Source": "main",
             "Updated": "2026-12-17T06:00:01.6799272+08:00",
+            "Info": ""
+        },
+        {
+            "Name": "yt-dlp",
+            "Version": "2026.12.12",
+            "Source": "main",
+            "Updated": "2026-12-17T20:39:35.9864069+08:00",
             "Info": ""
         },
         {
